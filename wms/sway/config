@@ -210,7 +210,7 @@ assign [app_id="dolphin"] 4
 #     bindsym Escape mode "default"
 # }
 # bindsym $mod+r mode "resize"
-bindsym $mod+Ctrl+h resize shrink width 5px
+bindsym $modCtrl+h resize shrink width 5px
 bindsym $mod+Ctrl+j resize grow height 5px
 bindsym $mod+Ctrl+k resize shrink height 5px
 bindsym $mod+Ctrl+l resize grow width 5px
@@ -229,6 +229,8 @@ bindsym $mod+Ctrl+l resize grow width 5px
     # Special key to take a screenshot with grim
     bindsym $mod+Shift+s exec grim -g "$(slurp)" - | wl-copy
     bindsym Print exec grim
+    # Status bar toggle
+    bindsym $mod+Shift+b exec pkill -SIGUSR1 waybar
 
 #
 # Border:
