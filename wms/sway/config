@@ -210,7 +210,7 @@ assign [app_id="dolphin"] 4
 #     bindsym Escape mode "default"
 # }
 # bindsym $mod+r mode "resize"
-bindsym $modCtrl+h resize shrink width 5px
+bindsym $mod+Ctrl+h resize shrink width 5px
 bindsym $mod+Ctrl+j resize grow height 5px
 bindsym $mod+Ctrl+k resize shrink height 5px
 bindsym $mod+Ctrl+l resize grow width 5px
@@ -260,3 +260,5 @@ bar {
 }
 
 include /etc/sway/config.d/*
+
+include ~/.config/sway/noctalia

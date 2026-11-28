@@ -11,7 +11,7 @@ command = /usr/bin/zsh
 shell-integration = detect
 
 ### Appearance
-theme = TokyoNight Night
+theme = noctalia
 font-size = 13
 font-family = FiraCodeNerdFont-Regular
 background-opacity = 0.8

@@ -3,9 +3,9 @@
 #   tmux attach -t home || tmux new -s home
 # fi
 
-# Set environment $VISUAL is neovim
+# Set environment $VISUAL & $EDITOR is neovim
 export VISUAL="nvim"
-export EDITOR="$VISUAL"
+export EDITOR="nvim"
 
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
@@ -16,6 +16,7 @@ fi
 
 # If you come from bash you might have to change your $PATH.O
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
+# export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
@@ -24,6 +25,10 @@ export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="powerlevel10k/powerlevel10k"
 # ZSH_THEME=random
 # ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
+# ZSH_THEME=""
+
+# To customize prompts, run p10k configure or edit ~/.p10k.zsh
+[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
@@ -53,11 +58,8 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # much, much faster.
 DISABLE_UNTRACKED_FILES_DIRTY="true"
 
-# Uncomment the following line if you want to change the command execution time
-# stamp shown in the history command output.
 # You can set one of the optional three formats:
 # "mm/dd/yyyy"|"dd.mm.yyyy"|"yyyy-mm-dd"
-# or set a custom format using the strftime function format specifications,
 # see 'man strftime' for details.
 # HIST_STAMPS="mm/dd/yyyy"
 
@@ -75,7 +77,7 @@ plugins=(
 	# zsh-autocomplete
   fzf-tab
 	sudo
-	tmux
+	# tmux
 	copypath
 	copyfile
 	dirhistory
@@ -88,10 +90,6 @@ plugins=(
 ZSH_AUTOSUGGEST_MANUAL_ACCEPT=1
 
 source $ZSH/oh-my-zsh.sh
-
-# User configuration
-
-# export MANPATH="/usr/local/man:$MANPATH"
 
 export LANG=en_US.UTF-8
 
@@ -117,11 +115,9 @@ if [ -f "$ALIAS_FILE" ]; then
 	source "$ALIAS_FILE"
 fi
 
- # Startup zoxide
+ # Startup
 eval "$(zoxide init zsh)"
-
-# To customize prompts, run p10k configure or edit ~/.p10k.zsh
-[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+# eval "$(starship init zsh)"
 
 # Aliases common
  alias vi="nvim"
