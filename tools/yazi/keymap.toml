@@ -1,0 +1,10 @@
+# Open shell here
+[[manager.prepend_keymap]]
+on = ["shift+T"]
+run = 'shell "$SHELL" --interactive'
+desc = "Open shell here"
+
+# [[manager.prepend_keymap]]
+# on = ["T"]
+# run = 'shell --orphan --confirm -- ghostty --working-directory="$PWD"'
+# desc = "Open Ghostty here"

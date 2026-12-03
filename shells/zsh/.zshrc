@@ -138,3 +138,6 @@ eval "$(zoxide init zsh)"
  alias ls="eza -G --icons=always --group-directories-last"
  alias lt="eza -T -a --icons=always --group-directories-last --no-permissions --hyperlink"
 
+
+autoload -U +X bashcompinit && bashcompinit
+complete -o nospace -C /usr/bin/terraform terraform
